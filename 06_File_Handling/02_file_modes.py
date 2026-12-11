@@ -1,0 +1,11 @@
+f = open("data.txt", "w")
+f.write("Write mode")
+f.close()
+f = open("data.txt", "a")
+f.write("\nAppend mode")
+f.close()
+f = open("data.txt", "r")
+print(f.read())
+f.close()
+import os
+os.remove("data.txt")

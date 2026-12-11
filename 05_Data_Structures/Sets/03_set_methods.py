@@ -1,0 +1,16 @@
+s = {1, 2, 3}
+s.add(4)
+print(s)
+s.update([5, 6])
+print(s)
+s.remove(6)
+print(s)
+s.discard(10)
+print(s)
+x = s.pop()
+print(x, s)
+s.clear()
+print(s)
+s = {1, 2, 3}
+s2 = s.copy()
+print(s2)
