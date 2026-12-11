@@ -1,0 +1,10 @@
+s = "Python3"
+print(s.isalpha())
+print(s.isalnum())
+print("123".isnumeric())
+print("123".isdigit())
+print("123".isdecimal())
+print("   ".isspace())
+print("abc".islower())
+print("ABC".isupper())
+print("Title Case".istitle())
